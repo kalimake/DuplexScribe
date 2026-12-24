@@ -1,0 +1,2 @@
+numpy
+transcribe-cpp==0.6.0

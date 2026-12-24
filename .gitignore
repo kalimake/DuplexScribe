@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+
+# AI models
+models/
+*.gguf
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Audio recordings
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.opus
+*.pcm
+
+# Private transcripts
+transcriptions/
+transcript_*.txt
+????-??-??_??-00.txt
+
+# Logs and monitoring snapshots
+*.log
+watch_*
+
+# Backups and archives
+*.bak
+*.zip
+*.swp
+*.tmp
+
+# Environment variables
+.env
+.env.*
+
+# Editor settings
+.vscode/
+.idea/
